@@ -1,2 +1,2 @@
-# Travel-Booking-System-in-Angular
-A Travel Booking and Destination Explorer is an Angular-based single-page application that lets users browse destinations, view travel packages, and book trips. It uses TypeScript, Angular Material, routing, services, and forms to create a responsive, user-friendly, and visually appealing travel experience.
+# Task-Manager-System-in-Angular
+A Task Manager System is a web application that helps users create, organize, update, and track tasks efficiently. It supports task priorities, due dates, and status updates, offering a clean, user-friendly interface to improve productivity and manage daily or project-based work effectively.
